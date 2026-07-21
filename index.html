@@ -1,9 +1,13 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
+  <!-- version: two-wedding-nights-2026-08-19-20 -->
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#8f5f43" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
   <title>دعوة زفاف</title>
 
   <!-- Bootstrap RTL 5.3 -->
@@ -626,26 +630,43 @@
       bride: "أميرة",
       groom: "سامي",
       initials: "أ & س",
-      weddingDateISO: "2026-09-21T18:30:00+01:00",
-      displayDate: "السبت ٢١ سبتمبر ٢٠٢٦ · ٦:٣٠ مساءً",
-      intro: "بكل حب وفرح، نتشرف بدعوتكم لمشاركتنا أجمل لحظات حياتنا.",
-      story: "جمعتنا الأيام على المحبة، واليوم نبدأ معًا وعدًا جديدًا. يسعدنا حضوركم لتكونوا جزءًا من هذه الذكرى الجميلة.",
+
+      // العد التنازلي يبدأ على موعد الليلة الأولى
+      weddingDateISO: "2026-08-19T19:00:00+01:00",
+
+      // يظهر في أعلى الصفحة
+      displayDate: "الأربعاء ١٩ أوت ٢٠٢٦ والخميس ٢٠ أوت ٢٠٢٦ · من ٧ مساءً إلى منتصف الليل",
+
+      intro: "بكل حب وفرح، نتشرف بدعوتكم لمشاركتنا فرحتنا في ليلتين مميزتين.",
+      story: "يسعدنا أن تكونوا معنا في ليلة الحنة والعشاء، ثم في ليلة الزفاف، لتشاركونا أجمل لحظات هذا الفصل الجديد.",
+
       venueName: "دار الجلد، تونس",
       venueAddress: "٥ نهج دار الجلد، تونس",
       mapsQuery: "Dar El Jeld Hotel & Spa Tunis",
+
       dressCode: "اللباس المقترح: أنيق، ألوان هادئة أو باستيل.",
-      rsvpDeadline: "٠١ سبتمبر ٢٠٢٦",
+      rsvpDeadline: "١٥ أوت ٢٠٢٦",
       phone: "+216 12 345 678",
       whatsappNumber: "21612345678",
-      whatsappMessage: "مرحبًا، أؤكد حضوري في زفاف أميرة وسامي.",
+      whatsappMessage: "مرحبًا، أؤكد حضوري في مناسبات الزفاف يومي 19 و20 أوت 2026.",
+
       heroImage: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=80",
       storyImage: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80",
+
+      // عدّل الليالي من هنا بسهولة
       program: [
-        { time: "٦:٣٠ مساءً", title: "استقبال الضيوف", text: "وصول الضيوف، التقاط الصور وتقديم المرطبات." },
-        { time: "٧:٣٠ مساءً", title: "مراسم الزفاف", text: "لحظة عائلية دافئة وتبادل التهاني." },
-        { time: "٨:٣٠ مساءً", title: "العشاء", text: "استقبال وعشاء احتفالي وسط أجواء راقية." },
-        { time: "١٠:٠٠ مساءً", title: "السهرة", text: "موسيقى، رقص واحتفال مع الأحباب." }
+        {
+          time: "الأربعاء ١٩ أوت ٢٠٢٦ · ١٩:٠٠ - ٠٠:٠٠",
+          title: "الحنة و العشاء",
+          text: "نستقبلكم في ليلة الحنة والعشاء وسط أجواء عائلية وفرحة دافئة."
+        },
+        {
+          time: "الخميس ٢٠ أوت ٢٠٢٦ · ١٩:٠٠ - ٠٠:٠٠",
+          title: "حفل الزفاف",
+          text: "نحتفل معكم بليلة الزفاف، بالموسيقى والفرح واللحظات الجميلة."
+        }
       ],
+
       gallery: [
         "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=80",
         "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=900&q=80",
